@@ -1,0 +1,17 @@
+[project]
+max_parallel_workers = 4
+max_loop_iterations = 50
+strict_sandbox = true
+default_branch = "main"
+
+[integrations]
+mco_command = "tools/node_modules/.bin/mco"
+ao_command = "tools/node_modules/.bin/ao"
+worker_provider = "codex"
+runtime = "native"
+
+# An empty list enables manifest-based gate detection. If nothing can be detected,
+# verification fails closed. For production use, replace this with explicit ordered
+# `[[verification.steps]]` entries tailored to the selected project.
+[verification]
+steps = []

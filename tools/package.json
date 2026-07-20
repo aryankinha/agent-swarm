@@ -1,0 +1,10 @@
+{
+  "name": "agentswarm-upstream-tools",
+  "private": true,
+  "description": "Pinned upstream orchestration foundations used by AgentSwarm",
+  "dependencies": {
+    "@aoagents/ao": "0.10.3",
+    "@tt-a1i/mco": "0.10.8"
+  }
+}
+
